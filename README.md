@@ -12,7 +12,7 @@
 3. Symptoms such as coughing with blood are stronger in High risk patients.
 
 ## Dashboard
-Cancer Risk Dashboard.PNG
+![Cancer Risk Dashboard](Cancer%20Risk%20Dashboard.PNG)
 
 ## Recommendations
 - Prioritise screening and awareness sessions for patients aged 30 to 49.

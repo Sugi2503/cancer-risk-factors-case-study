@@ -21,6 +21,5 @@
 
 ## Links
 - Kaggle notebook: https://www.kaggle.com/code/sugan2503m/cancer-risk-factors-case-study
-
 ## Limits
 This is a learning dataset. Results show patterns in this data only, not clinical conclusions.
